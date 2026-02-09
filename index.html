@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Southern Africa Hospitality & Events</title>
+  <link rel="stylesheet" href="styles.css">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;700&display=swap" rel="stylesheet">
+</head>
+<body>
+<!-- Header -->
+<header class="hero-section">
+  <nav class="navbar">
+    <div class="logo">Optimal Occasions</div>
+    <ul class="nav-links">
+      <li><a href="#services">Services</a></li>
+      <li><a href="#about">About Us</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+  </nav>
+
+  <div class="hero">
+    <!-- New Text Above Button -->
+    <p class="hero-subtext">
+      We are happy to help you brainstorm and organize an event that fully meets your specific needs,
+      no matter the size or occasion, such as graduation ceremonies, live events, and sports and private events.
+    </p>
+
+    <h1>Southern Africa’s No.1 Event Planning Company</h1>
+    <p>We plan and execute unforgettable weddings, concerts, business events, seminars, and more.</p>
+    <a href="#portfolio" class="btn">Plan Your Event</a>
+  </div>
+</header>
+
+
+<!-- Services -->
+<section id="services" class="services">
+  <h2>Our Services</h2>
+  <p class="services-intro">
+    We are happy to help you brainstorm and organize an event that fully meets your specific needs,
+    no matter the size or occasion, such as graduation ceremonies, live events, and sports and private events.
+  </p>
+
+  <div class="service-grid">
+    <div class="service-card">
+      <h3>Weddings</h3>
+      <p>Elegant, personalized weddings tailored to your vision.</p>
+    </div>
+    <div class="service-card">
+      <h3>Concerts</h3>
+      <p>Large-scale concerts with flawless logistics and execution.</p>
+    </div>
+    <div class="service-card">
+      <h3>Business Events</h3>
+      <p>Professional corporate events that impress stakeholders.</p>
+    </div>
+    <div class="service-card">
+      <h3>Seminars</h3>
+      <p>Seamless seminar planning with attention to detail.</p>
+    </div>
+  </div>
+
+  <!-- New Promotional Text -->
+  <div class="services-extra">
+    <h3>Are you ready to level up your event?</h3>
+    <p>
+      Every space at <strong>Prime Occastions</strong> can be furnished and styled to your specifications.
+      Our flexible layouts ensure that the space is perfectly geared to any event.
+    </p>
+  </div>
+</section>
+
+
+<!-- About -->
+<section id="about" class="about">
+  <h2>About Us</h2>
+  <p>
+    Based in Southern Africa, we are the region’s leading hospitality and operations company.
+    With years of expertise, we deliver world-class event planning and execution, ensuring every detail is perfect.
+  </p>
+</section>
+
+<!-- Contact -->
+<section id="fee" class="fee">
+  <h2>Consultation Fee</h2>
+  <p>📌 Please note: A call-out fee of <strong>R1400</strong> is required before consultation.
+    This ensures dedicated planning and execution for your event.</p>
+</section>
+
+<section id="contact" class="contact">
+  <h2>Contact Us</h2>
+  <p>Ready to plan your next big event? Request Call out today!</p>
+  <!-- Call Us Button -->
+  <a href="#" onclick="openPaymentForm()">Call Us</a>
+
+  <!-- Payment + Request Form -->
+  <div id="paymentForm" style="display:none;">
+    <h2>Consultation Call-Out Fee</h2>
+    <p>The call-out fee is R1400. Please use your phone number as the payment reference. Once payment is confirmed, we will call you back.</p>
+
+    <form action="process-payment.php" method="POST">
+      <label>Your Phone Number:</label>
+      <input type="text" name="phone" required>
+
+      <label>Amount:</label>
+      <input type="text" value="R1400" readonly>
+
+      <button type="submit">Pay Now</button>
+    </form>
+  </div>
+
+  <script>
+    function openPaymentForm() {
+      document.getElementById('paymentForm').style.display = 'block';
+    }
+  </script>
+
+
+<section id="team" class="team">
+  <h2>Meet Our Experts</h2>
+  <div class="team-grid">
+    <div class="team-card">
+      <img src="images/ceo.jpeg" alt="CEO" >
+      <h3>John Mokoena – CEO</h3>
+      <p>15+ years in hospitality leadership, specializing in large-scale event execution.</p>
+    </div>
+    <div class="team-card">
+      <img src="images/opmanager.jpeg" alt="Operations Manager">
+      <h3>Thandi Dlamini – Operations Manager</h3>
+      <p>Expert in logistics and vendor coordination, ensuring seamless operations.</p>
+    </div>
+    <div class="team-card">
+      <img src="images/eventdesigner.jpeg" alt="Event Designer">
+      <h3>Peter Khumalo – Event Designer</h3>
+      <p>Creative visionary with 10+ years designing weddings, concerts, and seminars.</p>
+    </div>
+    <div class="team-card">
+      <img src="images/clientrelations2.jpeg" alt="Client Relations">
+      <h3>Lerato Molefe – Client Relations</h3>
+      <p>Dedicated to client satisfaction, with deep experience in hospitality consulting.</p>
+    </div>
+  </div>
+</section>
+
+<section id="portfolio" class="portfolio">
+  <h2>Our Successful Events</h2>
+  <p>Browse through highlights of weddings, concerts, business events, and seminars we’ve executed across Southern Africa.</p>
+
+  <!-- Carousel Showcase -->
+  <div class="carousel-container">
+    <!-- Weddings -->
+    <div class="carousel" id="carousel1">
+      <img src="images/wedding1.jpg" alt="Wedding 1">
+      <img src="images/wedding2.jpg" alt="Wedding 2">
+      <img src="images/wedding3.jpg" alt="Wedding 3">
+    </div>
+
+    <!-- Concerts -->
+    <div class="carousel" id="carousel2">
+      <img src="images/concert2.png" alt="Concert 1">
+      <img src="images/Concert1.jpg" alt="Concert 2">
+      <img src="images/concert3.jpg" alt="Concert 3">
+    </div>
+
+    <!-- Business Events -->
+    <div class="carousel" id="carousel3">
+      <img src="images/Business1.JPG" alt="Business Event 1">
+      <img src="images/business2.JPG" alt="Business Event 2">
+      <img src="images/business3.jpeg" alt="Business Event 3">
+    </div>
+  </div>
+
+  <!-- Static Gallery Grid -->
+  <div class="gallery-grid">
+    <img src="images/wedding4.jpg" alt="Wedding Gallery">
+    <img src="images/concert4.jpg" alt="Concert Gallery">
+    <img src="images/business3.jpeg" alt="Business Gallery">
+    <img src="images/seminar.jpeg" alt="Seminar Gallery">
+  </div>
+</section>
+
+
+
+<!-- Footer -->
+<footer>
+  <p>&copy; 2026 Hospitality & Operations | Southern Africa’s No.1 Event Planning Company</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>

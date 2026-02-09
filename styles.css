@@ -1,0 +1,209 @@
+body {
+  font-family: 'Poppins', sans-serif;
+  margin: 0;
+  padding: 0;
+  line-height: 1.6;
+  color: #333;
+}
+body::after {
+content: "";
+background: url('images/concert3.jpeg') no-repeat bottom right;
+ background-size: 200px;
+ opacity: 0.3;
+ position:
+ absolute;
+ bottom: 20px;
+ right: 20px;
+ width: 200px;
+ height: 100px;
+ pointer-events: none;
+}
+
+
+header {
+  background: url('images/concert3.jpeg') no-repeat center center/cover;
+  color: white;
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  padding: 20px;
+}
+
+.nav-links {
+  list-style: none;
+  display: flex;
+  gap: 20px;
+}
+
+.nav-links a {
+  color: white;
+  text-decoration: none;
+  font-weight: 500;
+}
+
+.hero {
+  text-align: center;
+  margin: auto;
+}
+
+.hero h1 {
+  font-size: 3rem;
+  margin-bottom: 20px;
+}
+
+.btn {
+  background: #ff6600;
+  color: white;
+  padding: 12px 25px;
+  border: none;
+  border-radius: 5px;
+  text-decoration: none;
+  font-weight: 600;
+}
+
+.services, .about, .contact {
+  padding: 60px 20px;
+  text-align: center;
+}
+
+.service-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 20px;
+}
+
+.service-card {
+  background: #f9f9f9;
+  padding: 20px;
+  border-radius: 8px;
+}
+
+.contact form {
+  max-width: 500px;
+  margin: 20px auto;
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.contact input, .contact textarea {
+  padding: 10px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+}
+
+footer {
+  background: #222;
+  color: white;
+  text-align: center;
+  padding: 20px;
+}
+
+.team-grid, .gallery-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 20px;
+}
+
+.team-card, .gallery-grid img {
+  background: #f9f9f9;
+  border-radius: 8px;
+  padding: 15px;
+  text-align: center;
+}
+
+.team-card img {
+  width: 100%;
+  border-radius: 50%;
+}
+
+.portfolio {
+  padding: 60px 20px;
+  text-align: center;
+}
+
+.carousel-container {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 30px;
+  margin-bottom: 40px;
+}
+
+.carousel {
+  position: relative;
+  max-width: 800px;
+  margin: 0 auto;
+  overflow: hidden;
+  border-radius: 10px;
+}
+
+.carousel img {
+  width: 100%;
+  display: none;
+  transition: opacity 1s ease-in-out;
+}
+
+.carousel img.active {
+  display: block;
+  opacity: 1;
+}
+
+.gallery-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 15px;
+}
+
+.gallery-grid img {
+  width: 100%;
+  border-radius: 8px;
+}
+
+.hero-section {
+  background: url('images/concert2.png') no-repeat center center/cover;
+  color: white;
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+.hero-section::after {
+  content: "";
+  background: url('images/concert3.jpeg') no-repeat bottom right;
+  background-size: 200px;
+  opacity: 0.3;
+  position: absolute;
+  bottom: 20px;
+  right: 20px;
+  width: 200px;
+  height: 100px;
+  pointer-events: none;
+}
+
+
+.hero-subtext {
+  font-size: 1.2rem;
+  max-width: 800px;
+  margin: 0 auto 20px auto;
+  background: rgba(0,0,0,0.5);
+  padding: 15px;
+  border-radius: 8px;
+}
+.services-extra {
+  margin-top: 40px;
+  background: #f0f0f0;
+  padding: 25px;
+  border-radius: 8px;
+}
+
+.services-extra h3 {
+  color: #ff6600;
+  margin-bottom: 10px;
+}
+
